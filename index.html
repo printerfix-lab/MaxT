@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediaFire – Redirecting…</title>
+  <meta http-equiv="refresh" content="0;url="https://gsmxblog.com/maxtech-tool-download-free/" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:      #0a0a0f;
+      --surface: #13131a;
+      --accent:  #00d4ff;
+      --accent2: #7c3aed;
+      --text:    #e8eaf0;
+      --muted:   #6b7280;
+      --radius:  12px;
+    }
+
+    html, body {
+      height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: -50%;
+      background: radial-gradient(ellipse 60% 40% at 50% 50%,
+        rgba(0,212,255,.12) 0%,
+        rgba(124,58,237,.08) 50%,
+        transparent 70%);
+      animation: pulse 3s ease-in-out infinite;
+      pointer-events: none;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1);   opacity: .8; }
+      50%       { transform: scale(1.1); opacity: 1;  }
+    }
+
+    .card {
+      position: relative;
+      z-index: 1;
+      background: var(--surface);
+      border: 1px solid rgba(255,255,255,.07);
+      border-radius: var(--radius);
+      padding: 48px 52px;
+      max-width: 420px;
+      width: 90vw;
+      text-align: center;
+      box-shadow: 0 0 60px rgba(0,212,255,.06), 0 24px 64px rgba(0,0,0,.5);
+      animation: fadeUp .35s ease both;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .logo-icon {
+      width: 44px; height: 44px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+    }
+    .logo-name {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -.02em;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    h1 {
+      font-size: 1.05rem;
+      font-weight: 500;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    p {
+      font-size: .88rem;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 32px;
+    }
+
+    /* countdown ring */
+    .ring-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      margin-bottom: 28px;
+      width: 56px;
+      height: 56px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    svg.ring { width: 56px; height: 56px; position: absolute; top: 0; left: 0; }
+    .ring-track { stroke: rgba(255,255,255,.07); fill: none; stroke-width: 4; }
+    .ring-fill  {
+      fill: none; stroke: var(--accent); stroke-width: 4;
+      stroke-linecap: round;
+      stroke-dasharray: 138;
+      stroke-dashoffset: 138;
+      transform-origin: 50% 50%;
+      transform: rotate(-90deg);
+      animation: fillRing 0.001s linear forwards;
+    }
+    @keyframes fillRing {
+      to { stroke-dashoffset: 0; }
+    }
+
+    /* countdown number in center */
+    .countdown-num {
+      position: relative;
+      z-index: 2;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1;
+    }
+
+    .url-badge {
+      display: inline-block;
+      background: rgba(0,212,255,.08);
+      border: 1px solid rgba(0,212,255,.18);
+      color: var(--accent);
+      font-size: .78rem;
+      font-family: 'JetBrains Mono', 'Fira Code', monospace;
+      padding: 5px 14px;
+      border-radius: 99px;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color: #fff;
+      text-decoration: none;
+      font-size: .88rem;
+      font-weight: 600;
+      padding: 11px 28px;
+      border-radius: 8px;
+      transition: opacity .15s, transform .15s;
+    }
+    .btn:hover { opacity: .88; transform: translateY(-1px); }
+    .btn:active { transform: translateY(0); }
+
+    footer {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: .75rem;
+      color: var(--muted);
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="logo">
+      <div class="logo-icon">📡</div>
+      <span class="logo-name">GSM X Blog</span>
+    </div>
+
+    <div class="ring-wrap">
+      <svg class="ring" viewBox="0 0 46 46">
+        <circle class="ring-track" cx="23" cy="23" r="22"/>
+        <circle class="ring-fill"  cx="23" cy="23" r="22"/>
+      </svg>
+      <span class="countdown-num" id="num">⚡</span>
+    </div>
+
+    <h1>Redirecting you instantly…</h1>
+    <p>Taking you to the latest firmware guides, GSM tool downloads, and mobile repair tips.</p>
+
+    <div class="url-badge">gsmxblog.com</div><br/>
+
+    <a class="btn" href="https://gsmxblog.com/maxtech-tool-download-free/">Go now →</a>
+  </div>
+
+  <footer>Hosted on GitHub Pages · Download</footer>
+
+  <script>
+    setTimeout(() => { window.location.replace('https://gsmxblog.com/maxtech-tool-download-free/'); }, 1);
+  </script>
+</body>
+</html>
